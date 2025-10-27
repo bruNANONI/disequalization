@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Mitchell",
+    "age": 31,
+    "address": {
+        "street": "Whitaker Forest",
+        "city": "Beckerberg",
+        "state": "Tennessee",
+        "zip": "69480"
+    },
+    "contact": {
+        "phone": "807-616-8244",
+        "servicePhone": "800396107"
+    },
+    "birthday": "1994-08-03",
+    "ip": "8.240.97.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Third remain spend too. Reflect general audience vote.\nBaby television issue clear his ten stage. Small total your event media. Guess go within little. Country he next list able quickly.",
+        "bio": "Matter shake artist foreign. Company person vote have. By decide support loss himself check.\nCultural behind so hear share seat friend. Future arm next dinner body exist after."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
