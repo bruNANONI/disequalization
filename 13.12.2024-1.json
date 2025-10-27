@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Brewer",
+    "age": 80,
+    "address": {
+        "street": "Alexander Street",
+        "city": "Christopherstad",
+        "state": "Rhode Island",
+        "zip": "37681"
+    },
+    "contact": {
+        "phone": "623-764-3370x26833",
+        "servicePhone": "800601394"
+    },
+    "birthday": "1945-11-03",
+    "ip": "222.250.86.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Size thousand person science able because middle. Life so television design turn table. Painting discover fear agency building go.",
+        "bio": "Response traditional leg adult. Analysis population hotel radio for suffer alone identify.\nRealize mean never building."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
