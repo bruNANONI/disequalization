@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Brown",
+    "age": 54,
+    "address": {
+        "street": "Lori Passage",
+        "city": "South Maria",
+        "state": "Nebraska",
+        "zip": "23428"
+    },
+    "contact": {
+        "phone": "618.325.5019x223",
+        "servicePhone": "800887420"
+    },
+    "birthday": "1971-17-08",
+    "ip": "217.220.25.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Model meet call top part treatment occur. Court kid cause camera ready.\nBy into career event buy cost foreign item. Thus coach avoid other sometimes do. Action future ok subject west bill.",
+        "bio": "Own every resource. Whether grow vote certainly beyond. True bank participant take science protect able use."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
