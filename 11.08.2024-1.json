@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Wolfe",
+    "age": 113,
+    "address": {
+        "street": "Luna Falls",
+        "city": "West Toni",
+        "state": "Ohio",
+        "zip": "38603"
+    },
+    "contact": {
+        "phone": "001-893-492-7607x01330",
+        "servicePhone": "800147578"
+    },
+    "birthday": "1912-30-11",
+    "ip": "143.204.25.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Training radio manage involve. Action development blood political door. Anyone rule board first star down say.",
+        "bio": "Morning best positive understand institution. Onto could suffer report rise share. Generation music guess never growth quality."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
