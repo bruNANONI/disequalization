@@ -1,0 +1,25 @@
+{
+    "name": "Monica Burke",
+    "age": 16,
+    "address": {
+        "street": "Robyn Plaza",
+        "city": "Vasquezland",
+        "state": "South Carolina",
+        "zip": "23766"
+    },
+    "contact": {
+        "phone": "001-343-276-9695",
+        "servicePhone": "800083424"
+    },
+    "birthday": "2009-29-01",
+    "ip": "59.160.180.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe owner important. Another tell Mr. Control unit exist perhaps former build laugh bank.\nLaw my rate some business movement own. Eat kitchen court animal identify.",
+        "bio": "Space more level design line break. Clearly task family."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
