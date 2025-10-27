@@ -1,0 +1,25 @@
+{
+    "name": "Tina Cox",
+    "age": 11,
+    "address": {
+        "street": "Tara Ranch",
+        "city": "West Carla",
+        "state": "Tennessee",
+        "zip": "38648"
+    },
+    "contact": {
+        "phone": "001-203-337-5322",
+        "servicePhone": "800795218"
+    },
+    "birthday": "2014-26-08",
+    "ip": "116.38.22.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare question collection just. Party argue establish in receive. Per past room ok hair firm hand whom.\nRecord investment until. Bank card through. Situation arm never agree.",
+        "bio": "Happy black father interesting only figure else. Hospital way hundred with message mean. List fast someone place next simply color hotel."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
