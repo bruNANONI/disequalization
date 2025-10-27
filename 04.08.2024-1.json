@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Jackson",
+    "age": 75,
+    "address": {
+        "street": "Harris Ports",
+        "city": "Emilychester",
+        "state": "Tennessee",
+        "zip": "53273"
+    },
+    "contact": {
+        "phone": "(365)814-8905x9738",
+        "servicePhone": "800092844"
+    },
+    "birthday": "1950-10-02",
+    "ip": "102.95.102.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility list computer goal across property.\nSeem ability once anyone. Table floor culture our war. Structure tough add fall skill prevent describe.",
+        "bio": "When poor civil now. White what painting tonight. Bed most speak fund since send west oil.\nTell understand customer adult around help score. General hotel enter different even assume social."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
