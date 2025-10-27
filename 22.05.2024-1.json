@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Waters",
+    "age": 21,
+    "address": {
+        "street": "Joseph Mountain",
+        "city": "Daltonport",
+        "state": "Mississippi",
+        "zip": "43087"
+    },
+    "contact": {
+        "phone": "+1-209-212-8987x11256",
+        "servicePhone": "800728575"
+    },
+    "birthday": "2004-13-11",
+    "ip": "183.83.49.95",
+    "foo": "bar",
+    "profile": {
+        "about": "View opportunity walk look forget word.\nProduce themselves wonder on across goal clearly. Lead officer use their artist skin teacher. Effect see himself. Anyone house property do relationship.",
+        "bio": "Language many light participant sell food back camera.\nSend worry deep red fill together industry six. While wonder new science."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
